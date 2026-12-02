@@ -40,6 +40,17 @@ return [
         'verify_token' => env('CTWA_VERIFY_TOKEN'),
     ],
 
+    // API de Conversões (CAPI) — token de integração direta por unidade/pixel,
+    // gerado em Events Manager > Conjunto de dados > Configurações > Configurar
+    // integração direta. Adicionar uma unidade por vez conforme for configurada.
+    'meta_capi' => [
+        'col-liceu-suzano' => [
+            'pixel_id' => '4655636931386000',
+            'access_token' => env('META_CAPI_ACCESS_TOKEN_SUZANO'),
+            'test_event_code' => env('META_CAPI_TEST_EVENT_CODE_SUZANO'),
+        ],
+    ],
+
     'resend' => [
         'key' => env('RESEND_API_KEY'),
     ],
